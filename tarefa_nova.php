@@ -56,7 +56,7 @@ require_once 'header.php';
         <input type="date" name="prazo" id="prazo" value="<?php echo htmlspecialchars($prazo); ?>">
     </div>
     <div class="form-group">
-        <button type="submit" class="btn">💾 Salvar Tarefa</button>
+        <button type="submit" class="btn">Salvar Tarefa</button>
     </div>
 </form>
 

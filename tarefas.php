@@ -49,7 +49,7 @@ $status_map = [
                         <button type="submit" name="acao" value="mudar_status">Alterar</button>
                     </form>
                     
-                    <a href="tarefa_editar.php?id=<?php echo $tarefa['id']; ?>" class="btn-edit">✏️ Editar</a>
+                    <a href="tarefa_editar.php?id=<?php echo $tarefa['id']; ?>" class="btn-edit">Editar</a>
                 </div>
             </li>
         <?php endforeach; ?>
